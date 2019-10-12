@@ -5,6 +5,8 @@ The PWM output is on pin A3. The power circuit (not included here) includes a IR
 ![Pump and circuit in "off" mode.](http://www.hodges.org/rh/stm8/pwm_pump/off_60_s.jpeg)
 This picture shows the active circuit and pump mounted on a metal base. The pump is a 12 volt "peristaltic" pump that goes for $4 to $5 on eBay. The power supply is not shown.
 
+Note that I have painted S1, S2, S4, and S5 white for easy identification. I used appliance touch-up paint for that.
+
 The display currently shows that the pump is "OFF" and the PWM percentage is set to 60%
 
 You can turn the PWM on and off, and change the PWM percentage with the keypad buttons (S1 to S8). The S6 feature can be useful for measuring how much the pump will do in one minute at a PWM setting.
