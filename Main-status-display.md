@@ -6,16 +6,16 @@ This picture shows the active circuit and pump mounted on a metal base. The pump
 
 The display currently shows that the pump is "OFF" and the PWM percentage is set to 60%
 
-You can turn the PWM on and off, and change the PWM percentage with the keypad buttons (S1 to S8).
+You can turn the PWM on and off, and change the PWM percentage with the keypad buttons (S1 to S8). The S6 feature can be useful for measuring how much the pump will do in one minute at a PWM setting.
 
-*     S1: Choose OFF mode.
-*     S2: Choose RUN mode.
-*     S3: Switch between status and run time display.
-*     S4: Subtract 10% from PWM.
-*     S5: Add 10% to PWM.
-*     S6: (status display) Run pump for 60 seconds, then stop.
-*     S7: Subtract 1% from PWM.
-*     S8: Add 1% to PWM.
+     S1: Choose OFF mode.
+     S2: Choose RUN mode.
+     S3: Switch between status and run time display.
+     S4: Subtract 10% from PWM.
+     S5: Add 10% to PWM.
+     S6: Run pump for 60 seconds, then stop.
+     S7: Subtract 1% from PWM.
+     S8: Add 1% to PWM.
 
 The configuration items are in pwm_pump.h in case you wish to change something.
 
